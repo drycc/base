@@ -1,4 +1,4 @@
-DEV_REGISTRY ?= registry.drycc.cc
+# DRYCC_REGISTRY defaults to the CI-injected DEV_REGISTRY when not set.
 DRYCC_REGISTRY ?= ${DEV_REGISTRY}
 IMAGE = "${DRYCC_REGISTRY}"/drycc/base:"${CODENAME}"-"$(shell dpkg --print-architecture)"
 BASE_LAYER = "${IMAGE}"-prebuild
