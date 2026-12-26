@@ -5,7 +5,7 @@ set -u
 # Constants
 TMP_DIR=$(mktemp -d)
 STACK_CACHE_ROOT="/tmp/drycc/stack/cache"
-STACK_DOWNLOAD_URL="${STACK_DOWNLOAD_URL:-https://download.drycc.cc/stacks}"
+STACK_DOWNLOAD_URL="${STACK_DOWNLOAD_URL:-https://download.drycc.dev/stacks}"
 
 # OS Release
 # shellcheck source=/dev/null

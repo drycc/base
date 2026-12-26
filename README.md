@@ -1,6 +1,6 @@
 # Drycc Base Image
 
-[![Build Status](https://woodpecker.drycc.cc/api/badges/drycc/base/status.svg)](https://woodpecker.drycc.cc/drycc/base)
+[![Build Status](https://woodpecker.drycc.dev/api/badges/drycc/base/status.svg)](https://woodpecker.drycc.dev/drycc/base)
 
 A slimmed-down Debian-based container image used as the basis of [Drycc Workflow](https://github.com/drycc/workflow) and other components.
 
@@ -9,7 +9,7 @@ A slimmed-down Debian-based container image used as the basis of [Drycc Workflow
 Start your Dockerfile with this line:
 
 ```
-FROM registry.drycc.cc/drycc/base:codename
+FROM registry.drycc.dev/drycc/base:codename
 ```
 
 There isn't a `:latest` tag, because each debian version is a tag.

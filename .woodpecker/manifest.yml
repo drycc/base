@@ -8,7 +8,7 @@ steps:
   commands:
   - sed -i "s/{{codename}}/$${CODENAME}/g" .woodpecker/manifest.tmpl
   - sed -i "s/{{project}}/$${CI_REPO_NAME}/g" .woodpecker/manifest.tmpl
-  - sed -i "s/registry.drycc.cc/$${DRYCC_REGISTRY}/g" .woodpecker/manifest.tmpl
+  - sed -i "s/registry.drycc.dev/$${DRYCC_REGISTRY}/g" .woodpecker/manifest.tmpl
   environment:
     CODENAME:
       from_secret: codename
